@@ -1,0 +1,17 @@
+{
+  "footer": {
+    "logo": {
+      "height": {
+        "default": {
+          "$value": "{size.40}",
+          "$type": "dimension",
+          "$description": "footer .logo img height: 40px (--footer-logo-height). The wider steps follow footer.logo.height.tablet upstream."
+        },
+        "tablet": {
+          "$value": "{size.40}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

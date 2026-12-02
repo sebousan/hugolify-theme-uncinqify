@@ -1,0 +1,9 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/footer.css */
+@layer tokens {
+  :root {
+    --footer-logo-height: var(--size-40);
+    --footer-logo-height-tablet: var(--size-40);
+  }
+}

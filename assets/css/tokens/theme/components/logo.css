@@ -6,6 +6,11 @@
     --logo-color: var(--color-brand);
     --logo-font-size: var(--size-22);
     --logo-font-weight: var(--font-weight-bold);
+    --logo-height: var(--size-20);
+    --logo-height-tablet: var(--size-20);
+    --logo-height-tablet-wide: var(--size-20);
+    --logo-height-laptop: var(--size-20);
+    --logo-height-desktop: var(--size-20);
     --logo-letter-spacing: var(--letter-spacing-lg);
     --logo-text-transform: uppercase;
   }

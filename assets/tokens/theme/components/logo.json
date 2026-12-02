@@ -13,6 +13,29 @@
       "$value": "{fontWeight.bold}",
       "$type": "fontWeight"
     },
+    "height": {
+      "default": {
+        "$value": "{size.20}",
+        "$type": "dimension",
+        "$description": ".logo img height: 20px. Every breakpoint is set: the design system reads a -tablet-wide, -laptop and -desktop step that no upstream token defines."
+      },
+      "tablet": {
+        "$value": "{size.20}",
+        "$type": "dimension"
+      },
+      "tabletWide": {
+        "$value": "{size.20}",
+        "$type": "dimension"
+      },
+      "laptop": {
+        "$value": "{size.20}",
+        "$type": "dimension"
+      },
+      "desktop": {
+        "$value": "{size.20}",
+        "$type": "dimension"
+      }
+    },
     "letterSpacing": {
       "$value": "{letterSpacing.lg}",
       "$type": "dimension",

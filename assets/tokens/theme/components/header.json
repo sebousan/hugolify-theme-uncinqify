@@ -1,0 +1,11 @@
+{
+  "header": {
+    "logo": {
+      "maxWidth": {
+        "$value": "none",
+        "$type": "dimension",
+        "$description": "The design system caps the header logo image at 85% of the link that wraps it, which is the image's own width: the image comes out narrower than its height allows and gets squeezed. Un Cinq's wordmark is short, no cap needed."
+      }
+    }
+  }
+}
