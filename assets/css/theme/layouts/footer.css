@@ -1,0 +1,45 @@
+/* theme/layouts/footer.css */
+/*
+ * The footer as uncinq.dev draws it: room between the links of a row, and the
+ * information call to action set as an arrowed link rather than a filled button.
+ *
+ * In the components layer, not layouts: .nav-social sets its own --nav-gap
+ * there, and the components layer comes after layouts.
+ */
+@layer components {
+  footer[role='contentinfo'] {
+    /* The design system pulls every nav item back by its link padding, so that
+       a stacked list lines up with its column. In a row that pull eats the
+       space between the links: with no gap they sit one link padding apart. */
+    .nav-social {
+      --nav-gap: var(--spacing-sm);
+    }
+
+    .nav-legal {
+      @media (--tablet) {
+        --nav-gap: var(--spacing-sm);
+      }
+    }
+
+    /* Transparent, in the text colour, underlined. The padding gives the
+       pointer a target and is pulled back out, so the arrow lines up with the
+       column and the label keeps the typographic space under the text. */
+    .information .btn {
+      --btn-color-background: transparent;
+      --btn-color-background-hover: transparent;
+      --btn-color-border: transparent;
+      --btn-color-border-hover: transparent;
+      --btn-color-text: var(--color-text);
+      --btn-color-text-hover: var(--color-text);
+      --btn-color-text-decoration: currentColor;
+      --btn-color-text-decoration-hover: currentColor;
+      --btn-padding-block: var(--size-8);
+      --btn-padding-inline: var(--size-8);
+      --btn-shadow: none;
+      --btn-shadow-hover: none;
+
+      margin-block-start: calc(var(--spacing-typography) - var(--btn-padding-block));
+      margin-inline-start: calc(var(--btn-padding-inline) * -1);
+    }
+  }
+}

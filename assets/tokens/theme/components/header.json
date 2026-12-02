@@ -1,5 +1,15 @@
 {
   "header": {
+    "height": {
+      "$value": "{size.64}",
+      "$type": "dimension",
+      "$description": "Follows header.paddingBlock: the design system's 84px is a 20px padding around the same bar. Used to slide the bar away on scroll and to offset anchors."
+    },
+    "paddingBlock": {
+      "$value": "{spacing.xs}",
+      "$type": "dimension",
+      "$description": "A 64px bar on desktop as on uncinq.dev: 10px above and below the 44px highlighted button."
+    },
     "logo": {
       "maxWidth": {
         "$value": "none",

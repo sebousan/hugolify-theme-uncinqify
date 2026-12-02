@@ -1,5 +1,15 @@
 {
   "footer": {
+    "gap": {
+      "$value": "{spacing.sm}",
+      "$type": "dimension",
+      "$description": "Between the columns and the legal row: 40px from text to text once the link padding is counted, as on uncinq.dev."
+    },
+    "paddingBlock": {
+      "$value": "{spacing.fluid.lg}",
+      "$type": "dimension",
+      "$description": "80px on desktop, about 40px on a phone, as on uncinq.dev."
+    },
     "logo": {
       "height": {
         "default": {

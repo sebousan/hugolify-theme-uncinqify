@@ -17,6 +17,7 @@
 @import './theme/base/typography.css';
 
 /* Layouts */
+@import './theme/layouts/footer.css';
 @import './theme/layouts/header.css';
 
 /* Components */

@@ -3,6 +3,8 @@
 /* theme/components/header.css */
 @layer tokens {
   :root {
+    --header-height: var(--size-64);
+    --header-padding-block: var(--spacing-xs);
     --header-logo-max-width: none;
   }
 }

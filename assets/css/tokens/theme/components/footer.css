@@ -3,6 +3,8 @@
 /* theme/components/footer.css */
 @layer tokens {
   :root {
+    --footer-gap: var(--spacing-sm);
+    --footer-padding-block: var(--spacing-fluid-lg);
     --footer-logo-height: var(--size-40);
     --footer-logo-height-tablet: var(--size-40);
   }
